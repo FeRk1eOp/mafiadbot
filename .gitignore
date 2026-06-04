@@ -1,0 +1,6 @@
+.env
+players.json
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
